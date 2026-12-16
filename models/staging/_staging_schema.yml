@@ -1,0 +1,54 @@
+version: 2
+
+models:
+  - name: stg_orders
+    description: "Pedidos limpios y normalizados desde la fuente raw"
+    columns:
+      - name: order_id
+        description: "Identificador único del pedido"
+        tests:
+          - unique
+          - not_null
+      - name: customer_id
+        description: "Referencia al cliente"
+        tests:
+          - not_null
+      - name: product_id
+        description: "Referencia al producto"
+        tests:
+          - not_null
+      - name: status
+        description: "Estado del pedido"
+        tests:
+          - accepted_values:
+              values: ['completed', 'cancelled', 'refunded', 'pending']
+
+  - name: stg_customers
+    description: "Clientes limpios y normalizados"
+    columns:
+      - name: customer_id
+        description: "Identificador único del cliente"
+        tests:
+          - unique
+          - not_null
+      - name: email
+        description: "Email del cliente (normalizado a minúsculas)"
+        tests:
+          - unique
+          - not_null
+      - name: segment
+        description: "Segmento del cliente"
+        tests:
+          - accepted_values:
+              values: ['PREMIUM', 'STANDARD', 'GOLD']
+
+  - name: stg_products
+    description: "Productos limpios con métricas de margen calculadas"
+    columns:
+      - name: product_id
+        description: "Identificador único del producto"
+        tests:
+          - unique
+          - not_null
+      - name: margin_pct
+        description: "Porcentaje de margen bruto"

@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: int_orders_enriched
+    description: "Pedidos enriquecidos con información de clientes y productos, incluyendo métricas financieras calculadas"
+    columns:
+      - name: order_id
+        description: "Identificador único del pedido"
+        tests:
+          - unique
+          - not_null
+      - name: net_revenue
+        description: "Ingresos netos después de aplicar descuentos"
+      - name: gross_profit
+        description: "Beneficio bruto (ingresos netos - coste total)"
+      - name: margin_pct
+        description: "Porcentaje de margen bruto"

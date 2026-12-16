@@ -1,0 +1,13 @@
+product_id,product_name,category,subcategory,price,cost,supplier
+1,Laptop Pro 15,Electrónica,Computadoras,1299.99,780.00,TechSupplier SA
+2,Mouse Inalámbrico,Electrónica,Periféricos,29.99,12.00,TechSupplier SA
+3,Teclado Mecánico,Electrónica,Periféricos,89.99,45.00,KeyboardCo
+4,Monitor 27 4K,Electrónica,Pantallas,499.99,280.00,DisplayTech
+5,Auriculares BT,Electrónica,Audio,149.99,70.00,AudioBrand
+6,Silla Ergonómica,Mobiliario,Sillas,399.99,180.00,ComfortSeating
+7,Escritorio Standing,Mobiliario,Escritorios,699.99,350.00,DeskMakers
+8,Webcam HD,Electrónica,Periféricos,79.99,35.00,TechSupplier SA
+9,Hub USB-C,Electrónica,Accesorios,49.99,20.00,ConnectPro
+10,Lámpara LED,Iluminación,Lámparas,59.99,25.00,LightCorp
+11,Alfombrilla XL,Accesorios,Escritorio,24.99,8.00,DeskMakers
+12,Cable HDMI 4K,Electrónica,Accesorios,19.99,5.00,ConnectPro

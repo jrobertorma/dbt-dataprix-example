@@ -1,0 +1,11 @@
+customer_id,first_name,last_name,email,country,city,signup_date,segment
+1,Ana,García,ana.garcia@email.com,España,Madrid,2022-01-15,Premium
+2,Carlos,López,carlos.lopez@email.com,España,Barcelona,2022-02-20,Standard
+3,María,Martínez,maria.martinez@email.com,México,Ciudad de México,2022-03-10,Premium
+4,Juan,Rodríguez,juan.rodriguez@email.com,España,Valencia,2022-04-05,Standard
+5,Laura,González,laura.gonzalez@email.com,Argentina,Buenos Aires,2022-05-12,Gold
+6,Pedro,Sánchez,pedro.sanchez@email.com,España,Sevilla,2022-06-18,Standard
+7,Sofía,Fernández,sofia.fernandez@email.com,México,Guadalajara,2022-07-22,Gold
+8,Miguel,Torres,miguel.torres@email.com,Colombia,Bogotá,2022-08-30,Premium
+9,Carmen,Díaz,carmen.diaz@email.com,España,Bilbao,2022-09-14,Standard
+10,Roberto,Ruiz,roberto.ruiz@email.com,Chile,Santiago,2022-10-01,Gold
